@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hashra Shebin | Digital Marketer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP & Lenis -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script>
+</head>
+<body>
+    <div id="cursor"></div>
+
+    <nav class="navbar">
+        <div class="logo">HASHRA</div>
+        <div class="nav-btn-container">
+            <a href="mailto:hashrashebin@gmail.com" class="neu-btn sm">Email Me</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero-wrap">
+            <div id="hero" class="hero-sticky">
+                <div class="hero-container">
+                    <div class="hero-name-row">
+                        <h1 class="hero-huge-name">HASHRA</h1>
+                    </div>
+                    
+                    <div class="hero-content">
+                        <div class="hero-text-block">
+                            <p class="hero-subtitle">A results-driven marketing professional specializing in strategy, lead generation, and social media growth.</p>
+                            <a href="#contact" class="neu-btn" style="display: inline-flex; align-items: center; gap: 10px;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                                Get in touch
+                            </a>
+                        </div>
+                        <div class="hero-image-block neu-card">
+                            <img src="images/hashra.png" alt="Hashra Shebin" class="profile-img">
+                        </div>
+                        <div class="hero-availability">
+                            <p class="avail-label">Available for freelance work</p>
+                            <h3 class="avail-text">Marketing Head & HR</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Spacer to allow scrolling past the sticky hero -->
+            <div class="hero-spacer"></div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services">
+            <div class="section-header">
+                <h3 class="heading-1 uppercase">My Skills /</h3>
+                <div class="services-text">
+                    <p class="heading-4">I build brands, improve sales performance, and achieve measurable business growth through effective strategies.</p>
+                </div>
+            </div>
+
+            <div class="services-cards-container">
+                <div class="neu-card service-card card-1">
+                    <div class="card-number">01</div>
+                    <h2>Sales & Lead Conversion</h2>
+                    <p>Generating organic leads and converting them into sales. Focused on building sustainable organic growth rather than depending entirely on paid advertising.</p>
+                </div>
+                <div class="neu-card service-card card-2">
+                    <div class="card-number">02</div>
+                    <h2>Social Media Marketing</h2>
+                    <p>Growing Instagram presence (50K to 97K followers). Creating engaging carousel posts and organic videos generating 100K-200K+ reach.</p>
+                </div>
+                <div class="neu-card service-card card-3">
+                    <div class="card-number">03</div>
+                    <h2>Team Management & HR</h2>
+                    <p>Coordinating teams, employee management, academic assistance, and leading marketing initiatives for business growth.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MARQUEE SECTION -->
+        <section id="marquee-section">
+            <div id="marquee-1" class="marquee-row">
+                <h4>Digital Marketing • Social Media Growth • Lead Generation • Strategy •</h4>
+                <h4>Digital Marketing • Social Media Growth • Lead Generation • Strategy •</h4>
+            </div>
+            <div id="marquee-2" class="marquee-row marquee-bottom">
+                <h4>Sales Management • Brand Growth • HR & Team Coordination •</h4>
+                <h4>Sales Management • Brand Growth • HR & Team Coordination •</h4>
+            </div>
+        </section>
+
+        <!-- WORKS SECTION -->
+        <section id="works">
+            <div class="section-header">
+                <h3 class="heading-1 uppercase">Selected Projects /</h3>
+                <div class="services-text">
+                    <p class="heading-4">Featured achievements and campaigns that have driven significant organic growth and conversions.</p>
+                </div>
+            </div>
+
+            <div class="works-container">
+                <!-- Sticky Left Counter -->
+                <div class="works-counter-col">
+                    <div class="works-sticky-left">
+                        <div class="sticky-counter">
+                            <span>0</span>
+                            <div class="index-wrapper">
+                                <span id="work-index">1.</span>
+                            </div>
+                        </div>
+                        <img src="images/hashra-works.png" alt="Hashra Shebin" class="works-side-img">
+                    </div>
+                </div>
+                
+                <!-- Scrolling Works List -->
+                <div class="works-list-col">
+                    <!-- Project 1 -->
+                    <div class="work-card">
+                        <div class="work-img-wrapper neu-card">
+                            <img src="images/project1.jpg" alt="Organic Reach Campaign" class="work-img">
+                            <div class="img-overlay">
+                                <h3>2.6M+ Views</h3>
+                                <p>Organic Reach Campaign</p>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <p class="work-cat">Organic Sales & Lead Generation</p>
+                            <h3 class="work-title">Before Brain</h3>
+                            <div class="work-tags">
+                                <span class="neu-tag">Marketing</span>
+                                <span class="neu-tag">Lead Gen</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="work-card">
+                        <div class="work-img-wrapper neu-card">
+                            <img src="images/project2.jpg" alt="Instagram Growth" class="work-img">
+                            <div class="img-overlay">
+                                <h3>50K ➔ 97K</h3>
+                                <p>Instagram Growth</p>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <p class="work-cat">Social Media Growth</p>
+                            <h3 class="work-title">Instagram Strategy</h3>
+                            <div class="work-tags">
+                                <span class="neu-tag">Content</span>
+                                <span class="neu-tag">Video</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="work-card">
+                        <div class="work-img-wrapper neu-card">
+                            <img src="images/project3.jpg" alt="Leadership & Strategy" class="work-img">
+                            <div class="img-overlay">
+                                <h3>1 Year</h3>
+                                <p>Skala Technology</p>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <p class="work-cat">Marketing Head</p>
+                            <h3 class="work-title">Leadership & Strategy</h3>
+                            <div class="work-tags">
+                                <span class="neu-tag">Management</span>
+                                <span class="neu-tag">Business</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ORGANIC LEADS MARQUEE GALLERY -->
+        <section id="organic-marquee-gallery">
+            <h2 class="gallery-title">Organic Lead Evidence</h2>
+            
+            <div class="img-marquee-container">
+                <div class="img-marquee-row row-left" id="img-row-1"></div>
+                <div class="img-marquee-row row-right" id="img-row-2"></div>
+                <div class="img-marquee-row row-left" id="img-row-3"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="heading-1">Let's Work Together</h2>
+            <p class="contact-info">hashrashebin@gmail.com | 7510378180</p>
+            <div class="contact-actions">
+                <a href="https://wa.me/917510378180" target="_blank" rel="noopener noreferrer" class="neu-btn">WhatsApp Me</a>
+                <a href="mailto:hashrashebin@gmail.com" class="neu-btn">Send Email</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
